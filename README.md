@@ -19,7 +19,7 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 **Bulaal Consultancy** · Full-stack & DevOps engineer · Nov 2026 – present · Remote
 
-Bulaal Consultancy is a software consultancy in Mogadishu. I develop and maintain its ERP systems and run their deployment and servers.
+Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely.
 
 **Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026
 
