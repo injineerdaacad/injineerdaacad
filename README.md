@@ -1,9 +1,9 @@
-# Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+# Eng. Mohamed Ahmed Yusuf
 
 Full-stack, AI and DevOps engineer in Mogadishu, Somalia. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
 
 [![Email](https://img.shields.io/badge/Email-injineerdaacad%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:injineerdaacad@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B252%20615%20600%20765-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/252615600765)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-injineerdaacad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injineerdaacad)
 
 I build business software: ERP systems, the APIs behind them, and the web and mobile apps that use them. I work in Python with Flask and in TypeScript with Node.js, React and Next.js. Most of my work is on the back end: accounting, HR, reports, REST APIs, payments and security.
 
@@ -19,7 +19,7 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 **Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – present
 
-InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, worked full-time from November 2025 to October 2026, and still work with Taskplete remotely. More than 1,800 commits across 14 of its repositories.
+InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, worked full-time from November 2025 to October 2026, and still work with Taskplete remotely. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
 - **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
 - **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
@@ -54,8 +54,8 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 ## Contact
 
-- Email: injineerdaacad@gmail.com or engmohahonest@gmail.com
-- Phone and WhatsApp: +252 615 600 765
+- Email: injineerdaacad@gmail.com
+- LinkedIn: [linkedin.com/in/injineerdaacad](https://www.linkedin.com/in/injineerdaacad)
 - Kalsooni: [kalsooni.com](https://kalsooni.com), info@kalsooni.com
 - X: [@injineerdaacad](https://x.com/injineerdaacad)
 
