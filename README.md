@@ -11,9 +11,9 @@ I build business software: ERP systems, the APIs behind them, and the web and mo
 
 I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It covers accounting, stock, selling, buying, point of sale, HR and payroll, and fixed assets. It takes mobile-money payments through EVC Plus, ZAAD, SAHAL and eDahab, works in USD, SOS and SLSH, and is available in English and Somali.
 
-It's designed and documented, with more than 100 recorded design decisions, a full brand kit and draft legal documents, and I'm building it now. The first pilot customers are planned for February 2027.
+It's designed and documented, with more than 100 recorded design decisions, a full brand kit and draft legal documents, and I'm building it now.
 
-Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Prisma, Better Auth, Redis, BullMQ, Bun and Docker, on Hetzner servers managed with OpenTofu, cloud-init and Ansible. An Expo mobile app comes later.
+Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Prisma, Better Auth, Redis, BullMQ, Bun and Docker, on Contabo servers managed with OpenTofu, cloud-init and Ansible. An Expo mobile app comes later.
 
 ## Experience
 
@@ -23,7 +23,7 @@ Bulaal Consultancy is a software consultancy in Mogadishu. I develop and maintai
 
 **Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026
 
-InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025 and worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
+InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked flexible hours from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
 - **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
 - **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
