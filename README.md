@@ -17,9 +17,13 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 ## Experience
 
-**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – present
+**Bulaal Consultancy** · Full-stack & DevOps engineer · Nov 2026 – present · Remote
 
-InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, worked full-time from November 2025 to October 2026, and still work with Taskplete remotely. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
+Bulaal Consultancy is a software consultancy in Mogadishu. I develop and maintain its ERP systems and run their deployment and servers.
+
+**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026
+
+InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025 and worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
 - **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
 - **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
