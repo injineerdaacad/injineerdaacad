@@ -9,6 +9,8 @@ I build business software: ERP systems, the APIs behind them, and the web and mo
 
 ## Kalsooni
 
+**Kalsooni ICT Solutions** · Founder · Nov 2026 – present · Self-employed · Hybrid
+
 I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It covers accounting, stock, selling, buying, point of sale, HR and payroll, and fixed assets. It takes mobile-money payments through EVC Plus, ZAAD, SAHAL and eDahab, works in USD, SOS and SLSH, and is available in English and Somali.
 
 It's designed and documented, with more than 100 recorded design decisions, a full brand kit and draft legal documents, and I'm building it now.
