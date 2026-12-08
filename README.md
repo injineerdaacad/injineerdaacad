@@ -54,7 +54,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 ## Education
 
 - BSc in Computer Science, Somali National University, 2026
-- Full-Stack and AI Engineering programme, Dugsiiye (online), since March 2025: 1,131 of 1,132 lessons done and 145 of 147 exercises approved by mentors. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker, and AI engineering (LLM apps, RAG and multi-agent systems)
+- Full-Stack and AI Engineering programme, Dugsiiye (online), March 2025 – December 2026: Completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
 
 ## Contact
 
