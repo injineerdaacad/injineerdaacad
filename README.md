@@ -4,6 +4,7 @@ Full-stack, AI and DevOps engineer in Mogadishu, Somalia. Founder of [Kalsooni I
 
 [![Email](https://img.shields.io/badge/Email-injineerdaacad%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:injineerdaacad@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-injineerdaacad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injineerdaacad)
+[![Website](https://img.shields.io/badge/Website-injineerdaacad.dev-222222?style=flat&logo=googlechrome&logoColor=white)](https://injineerdaacad.dev)
 
 I build business software: ERP systems, the APIs behind them, and the web and mobile apps that use them. I work in Python with Flask, and in TypeScript with the MERN stack (MongoDB, Express, React, Node.js), Next.js and React Native. Most of my work is on the back end: accounting, HR, reports, REST APIs, payments and security.
 
@@ -63,6 +64,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 ## Contact
 
 - Email: injineerdaacad@gmail.com
+- Website: [injineerdaacad.dev](https://injineerdaacad.dev)
 - LinkedIn: [linkedin.com/in/injineerdaacad](https://www.linkedin.com/in/injineerdaacad)
 - Kalsooni: [kalsooni.com](https://kalsooni.com), info@kalsooni.com
 - X: [@injineerdaacad](https://x.com/injineerdaacad)
