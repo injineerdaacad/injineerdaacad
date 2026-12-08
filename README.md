@@ -41,6 +41,11 @@ Worked under supervision on the university's education system (Flask and Postgre
 - **[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor):** a RAG chatbot that gives farmers livestock health guidance and points them to nearby vets. Next.js and TypeScript.
 - **[Price Agent](https://github.com/injineerdaacad/price-agent):** a price comparison agent with a six-stage pipeline (understand, search, verify, match, normalise, rank) that finds real sellers and prices instead of letting the model guess. Inngest AgentKit.
 
+## Education
+
+- BSc in Computer Science, Somali National University, 2026
+- Full-Stack and AI Engineering programme, Dugsiiye (online), 2-year programme, March 2025 – present: Completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
+
 ## Skills
 
 - **Languages:** Python, JavaScript, TypeScript, SQL, Bash
@@ -52,11 +57,6 @@ Worked under supervision on the university's education system (Flask and Postgre
 - **DevOps:** Linux, Git and GitHub, Docker, Nginx, OpenTofu, cloud-init, Ansible, Contabo, Vercel, Railway
 - **Security:** JWT, RBAC, 2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking
 - **Integrations:** WaafiPay, WhatsApp, SMS, email, Cloudinary
-
-## Education
-
-- BSc in Computer Science, Somali National University, 2026
-- Full-Stack and AI Engineering programme, Dugsiiye (online), 2-year programme, March 2025 – present: Completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
 
 ## Contact
 
