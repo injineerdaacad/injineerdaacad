@@ -1,4 +1,4 @@
-# Eng. Mohamed Ahmed Yusuf
+# Mohamed Ahmed Yusuf
 
 Full-stack, AI and DevOps engineer in Mogadishu, Somalia. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
 
