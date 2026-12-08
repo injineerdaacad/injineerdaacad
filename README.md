@@ -44,9 +44,9 @@ Worked under supervision on the university's education system (Flask and Postgre
 ## Skills
 
 - **Back end:** Python, Flask, SQLAlchemy, Celery, Jinja2, WTForms, Node.js, Express, Socket.IO, REST APIs with Swagger
-- **Front end and mobile:** TypeScript, React, Next.js, Tailwind CSS, React Native (Expo)
+- **Front end and mobile:** JavaScript, TypeScript, React, Next.js, HTML and CSS, Tailwind CSS, React Native (Expo)
 - **Databases:** PostgreSQL, MongoDB, Redis, Supabase
-- **AI:** Vercel AI SDK with OpenAI and Gemini, RAG, Inngest AgentKit, Claude Code
+- **AI:** Vercel AI SDK with OpenAI and Gemini, RAG, multi-agent pipelines with Inngest AgentKit, Claude Code
 - **Security:** 2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking
 - **DevOps:** Linux, Contabo, Docker, Nginx, Git, OpenTofu, cloud-init, Ansible, Railway, Vercel
 - **Integrations:** WaafiPay, WhatsApp, SMS, email
@@ -54,7 +54,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 ## Education
 
 - BSc in Computer Science, Somali National University, 2026
-- Full-Stack and AI Engineering programme, Dugsiiye, since March 2025
+- Full-Stack and AI Engineering programme, Dugsiiye (online), since March 2025: 1,131 of 1,132 lessons done and 145 of 147 exercises approved by mentors. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker, and AI engineering (LLM apps, RAG and multi-agent systems)
 
 ## Contact
 
