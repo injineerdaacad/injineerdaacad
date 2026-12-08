@@ -21,7 +21,7 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely.
 
-**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Hybrid
+**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Full-time · Hybrid
 
 InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
