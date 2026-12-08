@@ -17,20 +17,20 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 ## Experience
 
-**Bulaal Consultancy** · Full-stack & DevOps engineer · Nov 2026 – present · Remote
+**Bulaal Consultancy** · Full-stack & DevOps engineer · Nov 2026 – present · Full-time · Hybrid
 
 Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely.
 
-**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026
+**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Hybrid
 
-InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked flexible hours from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
+InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
 - **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
 - **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
 - **EDU (education):** built most of it. Public admission portal, fees and receipts, result uploads, transcripts, numbered certificates and clearance cards.
 - **Shared core:** accounting, HR and attendance, reports, REST APIs with Swagger docs, the WaafiPay integration, security (2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking), backups and deployment scripts.
 
-**Somali National University** · Software development intern, ICT Software Section · Feb 2026 – Aug 2026
+**Somali National University** · Software development intern, ICT Software Section · Feb 2026 – Aug 2026 · Hybrid
 
 Worked under supervision on the university's education system (Flask and PostgreSQL), with more than 100 commits. My main work was the result-approval workflow, so each faculty can approve and publish only its own students' results.
 
@@ -43,13 +43,15 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 ## Skills
 
-- **Back end:** Python, Flask, SQLAlchemy, Celery, Jinja2, WTForms, Node.js, Express, Socket.IO, REST APIs with Swagger
-- **Front end and mobile:** JavaScript, TypeScript, React, Next.js, HTML and CSS, Tailwind CSS, React Native (Expo)
+- **Languages:** Python, JavaScript, TypeScript, SQL, Bash
+- **Back end:** Flask, SQLAlchemy, Celery, Jinja2, WTForms, Node.js, Express, Socket.IO, REST APIs with Swagger
+- **Front end:** HTML and CSS, Tailwind CSS, Bootstrap, React, Next.js, React Hook Form, Zod, Zustand
+- **Mobile:** React Native (Expo)
 - **Databases:** PostgreSQL, MongoDB, Redis, Supabase
-- **AI:** Vercel AI SDK with OpenAI and Gemini, RAG, multi-agent pipelines with Inngest AgentKit, Claude Code
-- **Security:** 2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking
-- **DevOps:** Linux, Contabo, Docker, Nginx, Git, OpenTofu, cloud-init, Ansible, Railway, Vercel
-- **Integrations:** WaafiPay, WhatsApp, SMS, email
+- **AI:** LLM APIs (OpenAI, Gemini, Claude), prompt engineering, tool calling, RAG, AI agents and multi-agent systems (Inngest AgentKit), Vercel AI SDK, MCP, Claude Code
+- **DevOps:** Linux, Git and GitHub, Docker, Nginx, OpenTofu, cloud-init, Ansible, Contabo, Vercel, Railway
+- **Security:** JWT, RBAC, 2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking
+- **Integrations:** WaafiPay, WhatsApp, SMS, email, Cloudinary
 
 ## Education
 
