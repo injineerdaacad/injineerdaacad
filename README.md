@@ -1,6 +1,6 @@
 # Mohamed Ahmed Yusuf
 
-Full-stack, AI and DevOps engineer in Mogadishu, Somalia. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
+Full-stack, AI and DevOps engineer in Mogadishu, Somalia, known as Eng. Honest. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
 
 [![Email](https://img.shields.io/badge/Email-injineerdaacad%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:injineerdaacad@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-injineerdaacad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injineerdaacad)
@@ -12,11 +12,11 @@ I build business software: ERP systems, the APIs behind them, and the web and mo
 
 **Kalsooni ICT Solutions** · Founder · Nov 2026 – present · Self-employed · Hybrid
 
-I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It covers accounting, stock, selling, buying, point of sale, HR and payroll, and fixed assets. It takes mobile-money payments through EVC Plus, ZAAD, SAHAL and eDahab, works in USD, SOS and SLSH, and is available in English and Somali.
+I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It starts with accounting, stock, selling and buying, then adds point of sale, HR and payroll, and fixed assets. It takes mobile-money payments through EVC Plus, ZAAD, SAHAL and eDahab, works in USD, SOS and SLSH, and is available in English and Somali.
 
-It's designed and documented, with more than 100 recorded design decisions, a full brand kit and draft legal documents, and I'm building it now.
+It's designed and documented, with more than 270 recorded design decisions, a full brand kit and draft legal documents, and I'm building the first release now: the ERP, the Console we run the business from, and the websites.
 
-Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Prisma, Better Auth, Redis, BullMQ, Bun and Docker, on Contabo servers managed with OpenTofu, cloud-init and Ansible. An Expo mobile app comes later.
+Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, Better Auth, Redis, BullMQ, Bun and Docker Compose behind Nginx, on Contabo. An Expo mobile app comes later.
 
 ## Experience
 
@@ -24,7 +24,7 @@ Planned stack: Next.js, TypeScript, PostgreSQL with one database per tenant, Pri
 
 Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely.
 
-**Taskplete ICT** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Full-time · Hybrid
+**Taskplete** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Full-time · Hybrid
 
 InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
@@ -39,19 +39,26 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 ## Projects
 
-- **[Online Voting System](https://github.com/injineerdaacad/online-voting-system):** an election platform for SNU with an admin dashboard, a student mobile app and a shared API. Real-time results over Socket.IO and an AI election assistant. Live: [admin dashboard](https://ovs.kalsooni.com) · [student app](https://vote.kalsooni.com).
-- **[SITS](https://github.com/injineerdaacad/sits):** the Somali Intercity Transport System, a bus booking platform for routes, passengers and cargo, with three role-based dashboards and Row Level Security. React and Supabase. Live at [sits.kalsooni.com](https://sits.kalsooni.com).
+- **[Online Voting System](https://github.com/injineerdaacad/online-voting-system):** an election platform for SNU with an admin dashboard, a student mobile app and a shared API. Real-time results over Socket.IO and an AI election assistant. Live: [admin dashboard](https://ovs.injineerdaacad.dev) · [student app](https://vote.injineerdaacad.dev).
+- **[SITS](https://github.com/injineerdaacad/sits):** the Somali Intercity Transport System, a bus booking platform for routes, passengers and cargo, with three role-based dashboards and Row Level Security. React and Supabase. Live at [sits.injineerdaacad.dev](https://sits.injineerdaacad.dev).
 - **[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor):** a RAG chatbot that gives farmers livestock health guidance and points them to nearby vets. Next.js and TypeScript.
 - **[Price Agent](https://github.com/injineerdaacad/price-agent):** a price comparison agent with a six-stage pipeline (understand, search, verify, match, normalise, rank) that finds real sellers and prices instead of letting the model guess. Inngest AgentKit.
 
 ## Education
 
-- BSc in Computer Science, Somali National University, 2026
-- Full-Stack and AI Engineering programme, Dugsiiye (online), 2-year programme, March 2025 – present: Completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
+- BSc in Computer Science, Somali National University (SNU), Sep 2021 – Feb 2026
+- Full-Stack and AI Engineering programme, Dugsiiye (online), Mar 2025 – Feb 2027: completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
+- Secondary school, Al-Imra Primary & Secondary School, 2021
+
+## Awards and certificates
+
+- Dugsiiye scholarship, one of six winners, Mar 2025
+- Internship completion certificate, Full-Stack Developer, Taskplete, Oct 2025
+- Certificate of honour, best student in the class, Al-Imra Primary & Secondary School, 2021
 
 ## Skills
 
-- **Languages:** Python, JavaScript, TypeScript, SQL, Bash
+- **Programming languages:** Python, JavaScript, TypeScript, SQL, Bash
 - **Back end:** Flask, SQLAlchemy, Celery, Jinja2, WTForms, Node.js, Express, Socket.IO, REST APIs with Swagger
 - **Front end:** HTML and CSS, Tailwind CSS, Bootstrap, React, Next.js, React Hook Form, Zod, Zustand
 - **Mobile:** React Native (Expo)
@@ -60,6 +67,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 - **DevOps:** Linux, Git and GitHub, Docker, Nginx, OpenTofu, cloud-init, Ansible, Contabo, Vercel, Railway
 - **Security:** JWT, RBAC, 2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking
 - **Integrations:** WaafiPay, WhatsApp, SMS, email, Cloudinary
+- **Spoken languages:** Somali (native), English
 
 ## Contact
 
