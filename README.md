@@ -1,8 +1,8 @@
-# Eng. Mohamed Ahmed Yusuf (Eng. Honest)
+# Eng. Mohamed Ahmed Yusuf (Engineer Honest)
 
 In Somali: **Injineer Maxamed Axmed Yuusuf (Injineer Daacad)**
 
-Full-stack, AI and DevOps engineer in Mogadishu, Somalia, known as Eng. Honest. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
+Full-stack, AI and DevOps engineer in Mogadishu, Somalia, known as Engineer Honest. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
 
 [![Email](https://img.shields.io/badge/Email-injineerdaacad%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:injineerdaacad@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-injineerdaacad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injineerdaacad)
