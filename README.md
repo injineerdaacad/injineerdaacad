@@ -22,41 +22,41 @@ Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, B
 
 ## Experience
 
-**Bulaal Consultancy** · Full-stack & DevOps engineer · Nov 2026 – present · Full-time · Hybrid
+**Bulaal Consultancy** · Full-Stack & DevOps Engineer · Nov 2026 – present · Full-time · Hybrid
 
-Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely.
+Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely, behind OAuth sign-in and role-based access.
 
-**Taskplete** · Full-stack developer on InfinitiERP · May 2025 – Oct 2026 · Full-time · Hybrid
+**Taskplete** · Full-Stack Developer, InfinitiERP · May 2025 – Oct 2026 · Intern May – Oct 2025, then full-time · Hybrid
 
 InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
 - **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
 - **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
 - **EDU (education):** built most of it. Public admission portal, fees and receipts, result uploads, transcripts, numbered certificates and clearance cards.
-- **Shared core:** accounting, HR and attendance, reports, REST APIs with Swagger docs, the WaafiPay integration, security (2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking), backups and deployment scripts.
+- **Shared core:** accounting, HR and attendance, reports, REST APIs with Swagger docs, the WaafiPay integration, English and Somali translations, security (2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking), backups and deployment scripts.
 
-**Somali National University** · Software development intern, ICT Software Section · Feb 2026 – Aug 2026 · Hybrid
+**Somali National University (SNU)** · Software Development Intern, ICT Software Section · Feb 2026 – Aug 2026 · Internship · Hybrid
 
-Worked under supervision on the university's education system (Flask and PostgreSQL), with more than 100 commits. My main work was the result-approval workflow, so each faculty can approve and publish only its own students' results.
+Worked under supervision on the university's education system (Flask and PostgreSQL), with more than 100 commits. My main work was the result-approval workflow, so each faculty can approve and publish only its own students' results. I also tested changes, documented the modules I worked on, and helped with routine Linux and Contabo deployment checks.
 
 ## Projects
 
-- **[Online Voting System](https://github.com/injineerdaacad/online-voting-system):** an election platform for SNU with an admin dashboard, a student mobile app and a shared API. Real-time results over Socket.IO and an AI election assistant. Live: [admin dashboard](https://ovs.injineerdaacad.dev) · [student app](https://vote.injineerdaacad.dev).
-- **[SITS](https://github.com/injineerdaacad/sits):** the Somali Intercity Transport System, a bus booking platform for routes, passengers and cargo, with three role-based dashboards and Row Level Security. React and Supabase. Live at [sits.injineerdaacad.dev](https://sits.injineerdaacad.dev).
-- **[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor):** a RAG chatbot that gives farmers livestock health guidance and points them to nearby vets. Next.js and TypeScript.
-- **[Price Agent](https://github.com/injineerdaacad/price-agent):** a price comparison agent with a six-stage pipeline (understand, search, verify, match, normalise, rank) that finds real sellers and prices instead of letting the model guess. Inngest AgentKit.
+- **[Online Voting System](https://github.com/injineerdaacad/online-voting-system):** an election platform for SNU with an admin dashboard, a student mobile app and a shared API. Real-time results over Socket.IO and an AI election assistant. Node.js, Express, MongoDB, JWT, React, TypeScript, Expo and Gemini. Live: [admin dashboard](https://ovs.injineerdaacad.dev) · [student app](https://vote.injineerdaacad.dev).
+- **[SITS](https://github.com/injineerdaacad/sits):** the Somali Intercity Transport System, a bus booking platform for routes, passengers and cargo, with three role-based dashboards and Row Level Security. React, Vite, Tailwind CSS and Supabase. Live at [sits.injineerdaacad.dev](https://sits.injineerdaacad.dev).
+- **[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor):** a RAG chatbot that gives farmers livestock health guidance from a knowledge base of 22 camel, goat, sheep and cattle diseases, replies in Somali or English, and points urgent cases to the nearest vet. A Dugsiiye AI engineering exercise. Next.js, TypeScript, Vercel AI SDK and Gemini.
+- **[Price Agent](https://github.com/injineerdaacad/price-agent):** a price comparison agent with a six-stage pipeline (understand, search, verify, match, normalise, rank) that finds real sellers and prices instead of letting the model guess. A Dugsiiye AI engineering exercise. Next.js, TypeScript, Inngest AgentKit, Gemini and Serper.
 
 ## Education
 
-- BSc in Computer Science, Somali National University (SNU), Sep 2021 – Feb 2026
+- BSc in Computer Science, Somali National University (SNU), Mogadishu, Sep 2021 – Feb 2026
 - Full-Stack and AI Engineering programme, Dugsiiye (online), Mar 2025 – Feb 2027: completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
-- Primary and secondary school, Al-Imra Primary & Secondary School, Aug 2013 – Jun 2021
+- Primary and secondary school, Al-Imra Primary & Secondary School, Hodan, Mogadishu, Aug 2013 – Jun 2021
 
 ## Awards and certificates
 
 - Dugsiiye scholarship, one of six winners, Mar 2025
-- Internship completion certificate, Full-Stack Developer, Taskplete, Oct 2025
-- Internship experience letter, Software Development Intern, Somali National University (ICT Software Section), Nov 2026
+- Internship completion certificate, Full-Stack Developer intern, May – Oct 2025, Taskplete, Oct 2025
+- Internship experience letter, Software Development Intern, ICT Software Section, Feb – Aug 2026, signed by the HR director, Somali National University (SNU), Nov 2026
 - Certificate of honour, best class monitor of 2020–2021, Al-Imra Primary & Secondary School, May 2021
 
 ## Skills
@@ -74,10 +74,12 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 ## Contact
 
+- Website email: info@injineerdaacad.dev
 - Email: injineerdaacad@gmail.com
+- Kalsooni: [kalsooni.com](https://kalsooni.com), info@kalsooni.com
 - Website: [injineerdaacad.dev](https://injineerdaacad.dev)
 - LinkedIn: [linkedin.com/in/injineerdaacad](https://www.linkedin.com/in/injineerdaacad)
-- Kalsooni: [kalsooni.com](https://kalsooni.com), info@kalsooni.com
+- GitHub: [github.com/injineerdaacad](https://github.com/injineerdaacad)
 - X: [@injineerdaacad](https://x.com/injineerdaacad)
 
 I'm open to work on ERP systems, SaaS products, and full-stack or AI applications.
