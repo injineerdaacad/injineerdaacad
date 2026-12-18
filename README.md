@@ -1,7 +1,5 @@
 # Eng. Mohamed Ahmed Yusuf (Engineer Honest)
 
-In Somali: **Injineer Maxamed Axmed Yuusuf (Injineer Daacad)**
-
 Full-stack, AI and DevOps engineer in Mogadishu, Somalia, known as Engineer Honest. Founder of [Kalsooni ICT Solutions](https://kalsooni.com).
 
 [![Email](https://img.shields.io/badge/Email-injineerdaacad%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:injineerdaacad@gmail.com)
@@ -14,7 +12,7 @@ I build business software: ERP systems, the APIs behind them, and the web and mo
 
 **Kalsooni ICT Solutions** · Founder · Nov 2026 – present · Self-employed · Hybrid
 
-I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It starts with accounting, stock, selling and buying, then adds point of sale, HR and payroll, and fixed assets. It confirms every mobile wallet and bank payment, works in USD, SOS and SLSH, and is available in English and Somali.
+I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It starts with accounting, stock, selling and buying, then adds point of sale, HR and payroll, and fixed assets. It records cash, bank and mobile money payments, each with its transaction ID, works in USD, SOS and SLSH, and is available in English and Somali.
 
 It's designed and documented, with more than 270 recorded design decisions, a full brand kit and draft legal documents, and I'm building the first release now: the ERP, the Console we run the business from, and the websites.
 
