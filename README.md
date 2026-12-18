@@ -82,4 +82,4 @@ Worked under supervision on the university's education system (Flask and Postgre
 - GitHub: [github.com/injineerdaacad](https://github.com/injineerdaacad)
 - X: [@injineerdaacad](https://x.com/injineerdaacad)
 
-I'm open to work on ERP systems, SaaS products, and full-stack or AI applications.
+I'm open to remote or on-site work on ERP systems, SaaS products, and full-stack or AI applications.
