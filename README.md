@@ -22,7 +22,7 @@ Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, B
 
 ## Experience
 
-**Bulaal Consultancy** · Full-Stack & DevOps Engineer · Nov 2026 – present · Full-time · Hybrid
+**Bulaal Consultancy** · Full-Stack, AI & DevOps Engineer · Nov 2026 – present · Full-time · Hybrid
 
 Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely, behind OAuth sign-in and role-based access.
 
