@@ -56,7 +56,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 - Dugsiiye scholarship, one of six winners, Mar 2025
 - Internship completion certificate, Full-Stack Developer, Taskplete, Oct 2025
-- Certificate of honour, best student in the class, Al-Imra Primary & Secondary School, 2021
+- Certificate of honour, best class monitor of 2020–2021, Al-Imra Primary & Secondary School, 2021
 
 ## Skills
 
