@@ -50,7 +50,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 - BSc in Computer Science, Somali National University (SNU), Sep 2021 – Feb 2026
 - Full-Stack and AI Engineering programme, Dugsiiye (online), Mar 2025 – Feb 2027: completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
-- Secondary school, Al-Imra Primary & Secondary School, 2021
+- Primary and secondary school, Al-Imra Primary & Secondary School, 2013 – 2021
 
 ## Awards and certificates
 
