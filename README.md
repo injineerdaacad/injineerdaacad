@@ -24,7 +24,7 @@ Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, B
 
 Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely, behind OAuth sign-in and role-based access.
 
-**Taskplete** · Full-Stack Developer, InfinitiERP · May 2025 – Oct 2026 · Intern May – Oct 2025, then full-time · Hybrid
+**Taskplete** · Full-Stack & DevOps Developer, InfinitiERP · May 2025 – Oct 2026 · Intern May – Oct 2025, then full-time · Hybrid
 
 InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
 
@@ -48,7 +48,7 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 - BSc in Computer Science, Somali National University (SNU), Mogadishu, Sep 2021 – Feb 2026
 - Full-Stack and AI Engineering programme, Dugsiiye (online), Mar 2025 – Feb 2027: completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
-- Primary and secondary school, Al-Imra Primary & Secondary School, Hodan, Mogadishu, Aug 2013 – Jun 2021
+- Primary and secondary school, Al-Imra Primary & Secondary School, Taleex, Hodan, Mogadishu, Aug 2013 – Jun 2021
 
 ## Awards and certificates
 
