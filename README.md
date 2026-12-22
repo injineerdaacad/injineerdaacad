@@ -6,36 +6,42 @@ Full-stack, AI and DevOps engineer in Mogadishu, Somalia, known as Engineer Hone
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-injineerdaacad-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/injineerdaacad)
 [![Website](https://img.shields.io/badge/Website-injineerdaacad.dev-222222?style=flat&logo=googlechrome&logoColor=white)](https://injineerdaacad.dev)
 
-I build business software: ERP systems, the APIs behind them, and the web and mobile apps that use them. I work in Python with Flask, and in TypeScript with the MERN stack (MongoDB, Express, React, Node.js), Next.js and React Native. Most of my work is on the back end: accounting, HR, reports, REST APIs, payments and security.
+I build business software: ERP systems, the APIs behind them, and the web and mobile apps that use them. I work in Python with Flask, and in TypeScript with the MERN stack, Next.js and React Native. Most of my work is on the back end: accounting, HR, reports, REST APIs, payments and security.
 
 ## Kalsooni
 
-**Kalsooni ICT Solutions** · Founder · Nov 2026 – present · Self-employed · Hybrid
+**Kalsooni ICT Solutions** · Founder · Nov 2026 – present · Self-employed · Hybrid · Taleh, Hodan, Mogadishu
 
-I founded Kalsooni ICT Solutions to build **Kalsooni**, a multi-tenant ERP sold as a subscription to businesses in Somalia. It starts with accounting, stock, selling and buying, then adds point of sale, HR and payroll, and fixed assets. It records cash, bank and mobile money payments, each with its transaction ID, works in USD, SOS and SLSH, and is available in English and Somali.
+I founded Kalsooni ICT Solutions to build **Kalsooni**, an ERP sold as a subscription to businesses in Somalia. It starts with accounting, stock, selling and buying, then adds point of sale, HR and payroll, and fixed assets. It records cash, bank and mobile money payments, each with its transaction ID, works in USD, SOS and SLSH, and in English and Somali.
 
-It's designed and documented, with more than 270 recorded design decisions, a full brand kit and draft legal documents, and I'm building the first release now: the ERP, the Console we run the business from, and the websites.
-
-Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, Better Auth, Redis, BullMQ, Bun and Docker Compose behind Nginx, on Contabo. An Expo mobile app comes later.
+- I designed the architecture and recorded more than 280 design decisions.
+- I made a full brand kit and drafted the legal documents: terms of service, privacy policy, SLA, data processing agreement and contracts.
+- Stack: Next.js, TypeScript, PostgreSQL with one database per customer, Prisma, Better Auth, Redis, BullMQ, Bun, and Docker Compose behind Nginx on Contabo.
+- I first wrote the server setup as code with OpenTofu, cloud-init and Ansible, then moved to one Docker Compose setup, which a small team can run more easily.
+- I'm building the first release now: the ERP, the Console we run the business from, and the websites. An Expo mobile app comes later.
 
 ## Experience
 
-**Bulaal Consultancy** · Full-Stack, AI & DevOps Engineer · Nov 2026 – present · Full-time · Hybrid
+**Bulaal Consultancy** · Full-Stack, AI & DevOps Engineer · Nov 2026 – present · Full-time · Hybrid · Mogadishu
 
-Software consultancy in Mogadishu. I develop and maintain its ERP systems, look after deployment and the servers, and built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely, behind OAuth sign-in and role-based access.
+Bulaal Consultancy is a software consultancy in Mogadishu. I develop and maintain its ERP systems, and look after deployment and the servers.
 
-**Taskplete** · Full-Stack & DevOps Developer, InfinitiERP · May 2025 – Oct 2026 · Intern May – Oct 2025, then full-time · Hybrid
+- I built an MCP server that lets AI assistants such as Claude and ChatGPT work with the ERP securely, with OAuth sign-in and role-based access.
 
-InfinitiERP is a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025, then worked full-time from November 2025 until October 2026. More than 1,800 commits across 14 of its repositories, including 647 on EDU, 534 on the shared core, 277 on AMS and 207 on TAMS.
+**Taskplete (InfinitiERP)** · Full-Stack & DevOps Developer · May 2025 – Oct 2026 · Intern May – Oct 2025, then full-time · Hybrid · Mogadishu
 
-- **AMS (airline):** main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, plus a versioned REST API for the mobile booking app.
-- **TAMS (travel agency):** main developer. Ticketing, visa processing, flight manifests, cargo with Somali-language WhatsApp updates, and sales and purchase invoices.
-- **EDU (education):** built most of it. Public admission portal, fees and receipts, result uploads, transcripts, numbered certificates and clearance cards.
-- **Shared core:** accounting, HR and attendance, reports, REST APIs with Swagger docs, the WaafiPay integration, English and Somali translations, security (2FA/OTP, rate limiting, reCAPTCHA, audit logs, IP blocking), backups and deployment scripts.
+I worked on InfinitiERP, a Flask and PostgreSQL ERP used by airlines, travel agencies, education institutions and other businesses. I joined as an intern in May 2025 and worked full-time from November 2025 until October 2026. I made more than 1,800 commits across 14 of its repositories.
 
-**Somali National University (SNU)** · Software Development Intern, ICT Software Section · Feb 2026 – Aug 2026 · Internship · Hybrid
+- **AMS (airline), 277 commits:** I was the main developer. Flight schedules, fares, bookings, ticket printing, refunds and flight manifests, and a versioned REST API with Swagger docs for the mobile booking app.
+- **TAMS (travel agency), 207 commits:** I was the main developer. Ticketing, visa processing, flight manifests, cargo with WhatsApp updates in Somali, and sales and purchase invoices.
+- **EDU (education), 647 commits:** I built most of it. The public admission portal, fees and receipts, result uploads, transcripts, numbered certificates and clearance cards.
+- **Shared core, 534 commits:** cost centres, VAT, payment approvals, bank transaction import with duplicate checks, write-off reports, employee records, attendance reports, onboarding and termination forms, the WaafiPay payment gateway, and English and Somali translations.
+- **Security:** 2FA/OTP, forced password changes, rate limiting, reCAPTCHA, sign-in audit logs and IP blocking, and a fix for an open-redirect vulnerability.
+- **Backups and deployment:** server-to-server and cloud-drive backups, and deployment scripts for client sites.
 
-Worked under supervision on the university's education system (Flask and PostgreSQL), with more than 100 commits. My main work was the result-approval workflow, so each faculty can approve and publish only its own students' results. I also tested changes, documented the modules I worked on, and helped with routine Linux and Contabo deployment checks.
+**Somali National University (SNU), ICT Software Section** · Software Development Intern · Feb 2026 – Aug 2026 · Internship · Hybrid · Mogadishu
+
+I worked under supervision on the university's education system (Flask and PostgreSQL), with more than 100 commits. My main work was the result-approval workflow, so each faculty can approve and publish only its own students' results. I also tested changes, documented the modules I worked on, and helped with routine Linux and Contabo deployment checks.
 
 ## Projects
 
@@ -46,9 +52,17 @@ Worked under supervision on the university's education system (Flask and Postgre
 
 ## Education
 
-- BSc in Computer Science, Somali National University (SNU), Mogadishu, Sep 2021 – Feb 2026
-- Full-Stack and AI Engineering programme, Dugsiiye (online), Mar 2025 – Feb 2027: completed all courses and mentor-reviewed exercises; certificate pending. Covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code)
-- Primary and secondary school, Al-Imra Primary & Secondary School, Taleex, Hodan, Mogadishu, Aug 2013 – Jun 2021
+**Somali National University (SNU)** · BSc in Computer Science · Sep 2021 – Feb 2026 · Mogadishu
+
+I graduated in February 2026, then interned in the university's ICT Software Section.
+
+**Dugsiiye** · Full-Stack and AI Engineering programme · Mar 2025 – Feb 2027 · Online · Two-year programme
+
+I've completed all the courses and mentor-reviewed exercises; the certificate is pending. It covered HTML, CSS, Tailwind, JavaScript, TypeScript, React, SQL and MongoDB, Node.js and Express, MERN, Next.js, React Native, Docker and VPS deployment, SaaS engineering, and AI engineering (LLM apps, RAG, multi-agent systems and agentic coding with Claude Code).
+
+**Al-Imra Primary & Secondary School** · Primary and secondary school · Aug 2013 – Jun 2021 · Taleh, Hodan, Mogadishu
+
+I studied here for eight years. In 2020–2021, my last year, I was named the best class monitor.
 
 ## Awards and certificates
 
