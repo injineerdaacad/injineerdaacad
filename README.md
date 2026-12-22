@@ -45,10 +45,49 @@ I worked under supervision on the university's education system (Flask and Postg
 
 ## Projects
 
-- **[Online Voting System](https://github.com/injineerdaacad/online-voting-system):** an election platform for SNU with an admin dashboard, a student mobile app and a shared API. Real-time results over Socket.IO and an AI election assistant. Node.js, Express, MongoDB, JWT, React, TypeScript, Expo and Gemini. Live: [admin dashboard](https://ovs.injineerdaacad.dev) · [student app](https://vote.injineerdaacad.dev).
-- **[SITS](https://github.com/injineerdaacad/sits):** the Somali Intercity Transport System, a bus booking platform for routes, passengers and cargo, with three role-based dashboards and Row Level Security. React, Vite, Tailwind CSS and Supabase. Live at [sits.injineerdaacad.dev](https://sits.injineerdaacad.dev).
-- **[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor):** a RAG chatbot that gives farmers livestock health guidance from a knowledge base of 22 camel, goat, sheep and cattle diseases, replies in Somali or English, and points urgent cases to the nearest vet. A Dugsiiye AI engineering exercise. Next.js, TypeScript, Vercel AI SDK and Gemini.
-- **[Price Agent](https://github.com/injineerdaacad/price-agent):** a price comparison agent with a six-stage pipeline (understand, search, verify, match, normalise, rank) that finds real sellers and prices instead of letting the model guess. A Dugsiiye AI engineering exercise. Next.js, TypeScript, Inngest AgentKit, Gemini and Serper.
+**[Online Voting System](https://github.com/injineerdaacad/online-voting-system)** · SNU election platform
+
+An election platform for Somali National University (SNU), with an admin dashboard, a student mobile app and one API behind both.
+
+- The database itself makes sure each student votes only once in an election.
+- Results update live over Socket.IO.
+- The student app's AI election assistant answers from prepared and election-specific answers first, then asks Gemini, with caching and a daily limit.
+- It has three user roles, each with its own access, and runs on Vercel behind Cloudflare.
+
+Stack: Node.js, Express, MongoDB, Socket.IO, JWT, React, TypeScript, Expo, Gemini
+
+[Admin dashboard](https://ovs.injineerdaacad.dev) · [Student app (web)](https://vote.injineerdaacad.dev)
+
+**[SITS](https://github.com/injineerdaacad/sits)** · Somali Intercity Transport System
+
+A bus booking platform for routes, passengers and cargo, with three role-based dashboards. It runs on Vercel.
+
+- It manages cities, stations, routes and vehicles in one place.
+- Passenger bookings, cargo bookings and payments share one system.
+- Supabase Row Level Security enforces each role's access in the database.
+
+Stack: React, Vite, React Router, Tailwind CSS, Supabase
+
+[Live site](https://sits.injineerdaacad.dev)
+
+**[Livestock Doctor](https://github.com/injineerdaacad/livestock-doctor)** · AI chatbot for farmers
+
+A RAG chatbot that gives farmers livestock health advice in Somali or English. A Dugsiiye AI engineering exercise.
+
+- It answers from a knowledge base of 22 camel, goat, sheep and cattle diseases, not from the model alone.
+- Gemini embeddings and cosine similarity find the closest disease.
+- It takes photos, and points urgent cases to the nearest vet.
+
+Stack: Next.js, TypeScript, Vercel AI SDK, Gemini, RAG
+
+**[Price Agent](https://github.com/injineerdaacad/price-agent)** · Price comparison agent
+
+A price comparison agent that finds real sellers and their prices. A Dugsiiye AI engineering exercise.
+
+- A multi-agent pipeline works in six stages: understand, search, verify, match, normalise and rank.
+- It checks each result against a real web page before showing it, so it doesn't make up sellers or prices.
+
+Stack: Next.js, TypeScript, Inngest AgentKit, Gemini, Serper
 
 ## Education
 
